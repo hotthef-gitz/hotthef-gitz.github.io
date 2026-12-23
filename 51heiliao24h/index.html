@@ -1,0 +1,1100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51黑料24h不打烊_实时爆料全天直击_吃瓜情报站</title>
+<meta name="description" content="51黑料24h不打烊，全天候实时爆料情报站，涵盖热门事件速报、深度解析、口碑榜单与网友热议，24小时持续更新，不熄灯不缺席。">
+<meta name="keywords" content="51黑料24h不打烊,24小时爆料,热门事件速报,实时情报站,夜猫子吃瓜">
+<meta name="theme-color" content="#141c2b">
+<meta property="og:title" content="51黑料24h不打烊_实时爆料全天直击_吃瓜情报站">
+<meta property="og:description" content="51黑料24h不打烊，全天候实时爆料情报站，涵盖热门事件速报、深度解析、口碑榜单与网友热议。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141c2b;
+  --ink-2:#1d2839;
+  --slate:#2b3648;
+  --muted:#68758c;
+  --line:#dfe4ec;
+  --bg:#f5f7fb;
+  --bg-2:#eef2f8;
+  --card:#ffffff;
+  --brand:#e2385f;
+  --brand-2:#ff6b3d;
+  --accent:#1f9d8f;
+  --text:#1a2233;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,28,43,.09);
+  --shadow-lg:0 18px 48px rgba(20,28,43,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0;letter-spacing:.2px}
+p{margin:0 0 1rem}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶部条 */
+.topbar{background:var(--ink);color:#c9d3e4;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar b{color:#ffd0d9}
+.live-dot{display:inline-block;width:.5rem;height:.5rem;border-radius:50%;background:#3ddc84;margin-right:.4rem;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
+
+/* 导航 */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--ink)}
+.logo-mark{width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.82rem;letter-spacing:.5px;box-shadow:0 6px 16px rgba(226,56,95,.35)}
+.nav-links{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav-links a{padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--slate);transition:.22s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--bg-2);color:var(--brand)}
+.nav-links a.active{background:var(--ink);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-wrap input{
+  width:14rem;max-width:46vw;padding:.55rem .9rem .55rem 2.1rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;font-size:.9rem;color:var(--text);transition:.22s;
+}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(226,56,95,.14);outline:none}
+.search-wrap .ico{position:absolute;left:.75rem;color:var(--muted);font-size:.9rem;pointer-events:none}
+.burger{display:none;background:var(--ink);color:#fff;border:0;border-radius:10px;width:2.6rem;height:2.6rem;font-size:1.1rem;cursor:pointer}
+.burger:hover{background:var(--brand)}
+.mobile-nav{display:none;flex-direction:column;padding:.4rem 0 .8rem;border-top:1px solid var(--line)}
+.mobile-nav.open{display:flex}
+.mobile-nav a{padding:.65rem .4rem;border-bottom:1px dashed var(--line);font-size:.96rem;color:var(--slate)}
+.mobile-nav a:hover{color:var(--brand)}
+
+/* 首屏 */
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--ink)}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.32;filter:saturate(.85)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(20,28,43,.95),rgba(20,28,43,.6) 55%,rgba(226,56,95,.42));z-index:0}
+.hero-inner{position:relative;z-index:1;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.6rem,6vw,4.5rem)}
+.hero-tag{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:.35rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.15rem);margin:1rem 0 .9rem;max-width:24ch}
+.hero h1 em{font-style:normal;color:#ffb3c1}
+.hero p.lead{max-width:56ch;color:#d8e0ee;font-size:clamp(.98rem,1.6vw,1.1rem)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.24s}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 12px 26px rgba(226,56,95,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(226,56,95,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem;max-width:660px}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:.9rem 1rem}
+.hero-stats strong{display:block;font-size:1.4rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:#b9c5d8}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--ink);display:flex;align-items:center;gap:.6rem}
+.section-head h2::before{content:"";width:.32rem;height:1.4rem;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--brand-2))}
+.section-head p{color:var(--muted);font-size:.92rem;margin:0;max-width:60ch}
+.eyebrow{font-size:.78rem;letter-spacing:2px;color:var(--brand);font-weight:700;text-transform:uppercase}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.28s cubic-bezier(.2,.7,.3,1);display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#f3c3cf}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg-2)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{position:absolute;left:.75rem;top:.75rem;background:rgba(20,28,43,.82);color:#fff;font-size:.72rem;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(6px)}
+.badge.hot{background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.02rem;color:var(--ink)}
+.card-body p{font-size:.88rem;color:var(--muted);margin:0;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;color:#8a95a8;border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.2rem}
+.tag{display:inline-block;font-size:.74rem;padding:.15rem .55rem;border-radius:999px;background:var(--bg-2);color:var(--slate);border:1px solid var(--line)}
+.like-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;font-size:.78rem;color:var(--slate);cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;transition:.2s}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.on{background:#ffe8ee;border-color:var(--brand);color:var(--brand);font-weight:700}
+.fav-btn{background:none;border:0;font-size:1rem;cursor:pointer;color:#b6c0d0;transition:.2s;line-height:1}
+.fav-btn.on{color:#f5a623;transform:scale(1.15)}
+
+/* 筛选标签 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--slate);padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 快讯流 */
+.news-shell{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.ticker{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.ticker-head{background:var(--ink);color:#fff;padding:.85rem 1.2rem;display:flex;align-items:center;justify-content:space-between;font-size:.9rem}
+.ticker-list{max-height:26rem;overflow-y:auto;padding:.4rem .6rem}
+.ticker-list::-webkit-scrollbar{width:6px}
+.ticker-list::-webkit-scrollbar-thumb{background:#cfd7e5;border-radius:999px}
+.ticker-item{display:flex;gap:.8rem;padding:.8rem .6rem;border-bottom:1px dashed var(--line)}
+.ticker-item:last-child{border-bottom:0}
+.ticker-time{flex:0 0 auto;font-size:.76rem;color:var(--brand);font-weight:700;font-variant-numeric:tabular-nums;padding-top:.15rem}
+.ticker-text{font-size:.9rem;color:var(--slate)}
+.ticker-text b{color:var(--ink)}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;box-shadow:var(--shadow);margin-bottom:1.2rem}
+.side-card h3{font-size:1.02rem;color:var(--ink);margin-bottom:.8rem;display:flex;align-items:center;gap:.5rem}
+.side-card h3::before{content:"◆";color:var(--brand);font-size:.7rem}
+.rank-list li{display:flex;gap:.7rem;padding:.5rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--slate)}
+.rank-list li:last-child{border-bottom:0}
+.rank-num{flex:0 0 1.5rem;height:1.5rem;border-radius:8px;background:var(--bg-2);color:var(--muted);display:grid;place-items:center;font-size:.76rem;font-weight:700}
+.rank-list li:nth-child(1) .rank-num{background:var(--brand);color:#fff}
+.rank-list li:nth-child(2) .rank-num{background:var(--brand-2);color:#fff}
+.rank-list li:nth-child(3) .rank-num{background:#f0b429;color:#fff}
+.quote{font-size:.88rem;color:var(--slate);background:var(--bg);border-left:3px solid var(--accent);padding:.8rem 1rem;border-radius:0 10px 10px 0}
+
+/* 榜单双栏 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature h3{font-size:clamp(1.15rem,2.2vw,1.5rem);color:var(--ink);margin-bottom:.8rem}
+.feature p{color:var(--muted);font-size:.94rem}
+.feature ul.kv li{display:flex;gap:.6rem;padding:.35rem 0;font-size:.9rem;color:var(--slate)}
+.feature ul.kv li::before{content:"▸";color:var(--brand)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.8rem;margin-top:.5rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(180deg,var(--brand),var(--accent))}
+.timeline-item{position:relative;padding-bottom:1.4rem}
+.timeline-item::before{content:"";position:absolute;left:-1.55rem;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;background:#fff;border:2px solid var(--brand)}
+.timeline-item h4{font-size:.98rem;color:var(--ink);margin-bottom:.25rem}
+.timeline-item span{font-size:.78rem;color:var(--brand);font-weight:700;font-variant-numeric:tabular-nums}
+.timeline-item p{font-size:.88rem;color:var(--muted);margin:.2rem 0 0}
+
+/* 专题/长文 */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.3rem,3vw,2.2rem);box-shadow:var(--shadow)}
+.panel h3{font-size:1.15rem;color:var(--ink);margin:1.4rem 0 .6rem}
+.panel h3:first-child{margin-top:0}
+.panel p{color:#3b4658;font-size:.95rem}
+.panel strong{color:var(--ink)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;transition:.25s}
+.faq-item:hover{border-color:#f3c3cf}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.96rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .arrow{transition:.3s;color:var(--brand)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* 互动区 */
+.actions-bar{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.mini-btn{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.86rem;color:var(--slate);cursor:pointer;transition:.22s;display:inline-flex;gap:.4rem;align-items:center}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.mini-btn.done{background:#e8f7f4;border-color:var(--accent);color:#137a6e}
+
+/* 弹窗与 Toast */
+.modal-mask{position:fixed;inset:0;background:rgba(20,28,43,.6);backdrop-filter:blur(4px);display:none;place-items:center;z-index:80;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);animation:rise .28s ease}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.modal h3{font-size:1.1rem;color:var(--ink);margin-bottom:.8rem}
+.modal p,.modal li{font-size:.9rem;color:var(--muted)}
+.modal textarea{width:100%;min-height:6rem;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.9rem;resize:vertical}
+.modal .close{float:right;background:none;border:0;font-size:1.3rem;color:var(--muted);cursor:pointer;line-height:1}
+.modal-cols{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;font-size:.88rem}
+.modal-cols dt{color:var(--ink);font-weight:600}
+.modal-cols dd{margin:0 0 .5rem;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:var(--shadow-lg)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:1rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand)}
+
+/* 页脚 */
+.site-footer{background:var(--ink);color:#a9b6c9;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.85rem;line-height:1.9}
+.site-footer a:hover{color:#ffb3c1}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.footer-logo{color:#fff;font-weight:800;font-size:1.05rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.7rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .news-shell{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-links{display:none}
+  .burger{display:block}
+  .search-wrap input{width:9.5rem;font-size:.84rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .feature,.split{grid-template-columns:1fr}
+  .section-head{align-items:flex-start}
+  .topbar .container{font-size:.76rem}
+  .modal-cols{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51黑料24h不打烊",
+  "url":"https://www.51heiliaotv.example/",
+  "description":"51黑料24h不打烊，全天候实时爆料情报站，涵盖热门事件速报、深度解析、口碑榜单与网友热议，24小时持续更新。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"51黑料24h不打烊编辑部",
+    "logo":"https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=120&q=70"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.51heiliaotv.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span><span class="live-dot"></span>情报通道运行中 · <b>51黑料24h不打烊</b> 持续更新</span>
+    <span>当前值班：夜间情报组 · 12月3日 星期五</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">
+        <span class="logo-mark">51</span>51黑料24h不打烊
+      </a>
+      <div class="nav-links" id="desktopNav">
+        <a href="#top" class="active">首页</a>
+        <a href="#flash">实时速报</a>
+        <a href="#topics">专题深挖</a>
+        <a href="#board">口碑榜单</a>
+        <a href="#timeline">今日时间线</a>
+        <a href="#insight">情报解读</a>
+        <a href="#faq">常见疑问</a>
+      </div>
+      <div class="nav-tools">
+        <div class="search-wrap">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索事件 / 榜单 / 关键词" aria-label="站内搜索">
+        </div>
+        <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#top">首页</a>
+      <a href="#flash">实时速报</a>
+      <a href="#topics">专题深挖</a>
+      <a href="#board">口碑榜单</a>
+      <a href="#timeline">今日时间线</a>
+      <a href="#insight">情报解读</a>
+      <a href="#faq">常见疑问</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1600&q=70" alt="夜间情报编辑室亮着灯的工作台，象征51黑料24h不打烊全天候值守">
+    </div>
+    <div class="container hero-inner">
+      <span class="hero-tag"><span class="live-dot"></span>24小时在线 · 不熄灯</span>
+      <h1>51黑料24h不打烊，把每一个<em>实时爆料</em>送达到你手上</h1>
+      <p class="lead">白天追热点，凌晨看细节。51黑料24h不打烊以全天候值守的方式整理热门事件速报、口碑榜单与网友热议，从线报接收到交叉核对，再到深度解析，每个环节都保持在线状态，让深夜与清晨都能赶上同一波情报节奏。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#flash">立即查看实时速报</a>
+        <a class="btn btn-ghost" href="#board">进入口碑榜单</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>24h</strong><span>全职守候</span></div>
+        <div><strong>168h</strong><span>每周不断档</span></div>
+        <div><strong>6</strong><span>条情报主线</span></div>
+        <div><strong>0</strong><span>断更记录</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实时速报 -->
+  <section id="flash">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Real-time</span>
+          <h2>实时速报 · 全天候情报流</h2>
+          <p>以小时为单位滚动更新，覆盖热门事件速报、人物动态与口碑风向。使用下方标签可快速筛选，支持关键词即时过滤。</p>
+        </div>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="速报标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="速报">热门速报</button>
+        <button class="chip" data-filter="解析">深度解析</button>
+        <button class="chip" data-filter="口碑">口碑风向</button>
+        <button class="chip" data-filter="夜场">夜场观察</button>
+      </div>
+
+      <div class="grid grid-3" id="flashGrid">
+        <article class="card" data-cat="速报" data-key="跨城巡演 档期 速报 现场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="夜间演唱会舞台灯光与人群，对应51黑料24h不打烊跨城巡演速报">
+            <span class="badge hot">HOT</span>
+          </div>
+          <div class="card-body">
+            <h3>跨城巡演档期突调，夜场加场消息提前流出</h3>
+            <p>三个城市的加场安排同时出现变动，主办方在凌晨发布补充说明。51黑料24h不打烊情报组已核对场馆公告与票务节奏，确认首批放票时间窗口集中在晚上十点之后。</p>
+            <div class="card-meta">
+              <span class="tag">热门速报</span>
+              <span>
+                <button class="like-btn" data-likes="128">👍 <span>128</span></button>
+                <button class="fav-btn" aria-label="收藏该速报">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解析" data-key="口碑 反转 解析 时间线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="摊开的报纸与笔记本，用于51黑料24h不打烊深度解析栏目">
+            <span class="badge">解析</span>
+          </div>
+          <div class="card-body">
+            <h3>口碑反转事件复盘：三条关键时间线一次说清</h3>
+            <p>从最初的单点爆料到多方回应，事件热度在三小时内完成两次转折。我们按小时整理出关键节点，并标注了信息来源的可信度差异，方便读者自行判断节奏。</p>
+            <div class="card-meta">
+              <span class="tag">深度解析</span>
+              <span>
+                <button class="like-btn" data-likes="96">👍 <span>96</span></button>
+                <button class="fav-btn" aria-label="收藏该解析">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="口碑" data-key="口碑 评分 榜单 更新">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="数据看板与曲线图，展示51黑料24h不打烊口碑风向统计">
+            <span class="badge">风向</span>
+          </div>
+          <div class="card-body">
+            <h3>口碑风向标更新：本周评分曲线出现明显抬升</h3>
+            <p>连续七日的口碑采样显示，讨论量的峰值集中在夜间十一点至凌晨两点。评论正负比例由 6:4 收窄至 7:3，说明舆论判断正在趋于稳定。</p>
+            <div class="card-meta">
+              <span class="tag">口碑风向</span>
+              <span>
+                <button class="like-btn" data-likes="74">👍 <span>74</span></button>
+                <button class="fav-btn" aria-label="收藏该风向条目">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="夜场" data-key="夜场 观察 凌晨 值守">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="深夜城市灯光与山脊剪影，呼应51黑料24h不打烊夜场观察">
+            <span class="badge">夜场</span>
+          </div>
+          <div class="card-body">
+            <h3>凌晨情报窗口：为什么夜班编辑要守到四点</h3>
+            <p>不少事件的第一手线索出现在后半夜，白天几乎看不到踪迹。值守组因此把班次延长到凌晨四点，确保清晨打开页面的人能看到完整经过。</p>
+            <div class="card-meta">
+              <span class="tag">夜场观察</span>
+              <span>
+                <button class="like-btn" data-likes="58">👍 <span>58</span></button>
+                <button class="fav-btn" aria-label="收藏该夜场观察">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="速报" data-key="品牌 联动 限时 速报">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=70" alt="简洁背景上的腕表产品，对应51黑料24h不打烊品牌联动速报">
+            <span class="badge hot">HOT</span>
+          </div>
+          <div class="card-body">
+            <h3>品牌联动限时活动开启，夜间档名额最先告急</h3>
+            <p>参与方式比往年简化，需要关注的只有时间窗口与身份核验两步。根据速报群回传，晚十点后的首批名额在二十分钟内被抢空。</p>
+            <div class="card-meta">
+              <span class="tag">热门速报</span>
+              <span>
+                <button class="like-btn" data-likes="112">👍 <span>112</span></button>
+                <button class="fav-btn" aria-label="收藏该联动速报">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解析" data-key="信息 核对 方法 解析">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="多人围坐讨论与屏幕，体现51黑料24h不打烊信息核对流程">
+            <span class="badge">解析</span>
+          </div>
+          <div class="card-body">
+            <h3>传闻如何变成可信情报：三层核对法拆解</h3>
+            <p>原始线报、二次转述与官方口径之间往往存在偏差。情报组采用时间戳比对、多源交叉与截图溯源三步处理，尽量把不确定性控制在可接受范围内。</p>
+            <div class="card-meta">
+              <span class="tag">深度解析</span>
+              <span>
+                <button class="like-btn" data-likes="87">👍 <span>87</span></button>
+                <button class="fav-btn" aria-label="收藏该解析方法">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="口碑" data-key="口碑 争议 讨论 更新">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="桌面上的数据报表与咖啡，对应51黑料24h不打烊口碑争议讨论">
+            <span class="badge">风向</span>
+          </div>
+          <div class="card-body">
+            <h3>争议讨论回到理性区间，长评比例首次过半</h3>
+            <p>与短时间内的情绪化评论相比，长评更关注细节与成因。过去一周，三百字以上的讨论明显增多，显示出读者对深度内容的需求正在上升。</p>
+            <div class="card-meta">
+              <span class="tag">口碑风向</span>
+              <span>
+                <button class="like-btn" data-likes="63">👍 <span>63</span></button>
+                <button class="fav-btn" aria-label="收藏该口碑条目">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="夜场" data-key="夜读 内容 陪伴 夜场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="书本与台灯构成的夜读场景，呼应51黑料24h不打烊夜场陪伴内容">
+            <span class="badge">夜场</span>
+          </div>
+          <div class="card-body">
+            <h3>夜间阅读习惯调查：凌晨一点是第二个高峰</h3>
+            <p>反馈显示，超过三成读者会在睡前查看一次更新。为此我们固定了凌晨一点的简报推送，用最短的篇幅交代过去六小时发生了什么。</p>
+            <div class="card-meta">
+              <span class="tag">夜场观察</span>
+              <span>
+                <button class="like-btn" data-likes="45">👍 <span>45</span></button>
+                <button class="fav-btn" aria-label="收藏该夜读观察">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="速报" data-key="对话 专访 速报 人物">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="专注交谈的人物特写，用于51黑料24h不打烊对话速报">
+            <span class="badge">速报</span>
+          </div>
+          <div class="card-body">
+            <h3>对话速报：当事人首次回应，措辞留有余地</h3>
+            <p>回应中回避了最关键的时间点，只承认部分事实。我们保留了原文段落，并标注了前后两次表述的差异，供读者自行对照。</p>
+            <div class="card-meta">
+              <span class="tag">热门速报</span>
+              <span>
+                <button class="like-btn" data-likes="101">👍 <span>101</span></button>
+                <button class="fav-btn" aria-label="收藏该对话速报">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有匹配的速报条目，试试更短的关键词，或点击“全部”重置筛选。</p>
+    </div>
+  </section>
+
+  <!-- 快讯流 + 侧栏 -->
+  <section style="padding-top:0">
+    <div class="container news-shell">
+      <div class="ticker" aria-label="24小时速报流">
+        <div class="ticker-head">
+          <span><span class="live-dot"></span>51黑料24h不打烊 · 速报流</span>
+          <span style="font-size:.78rem;color:#b9c5d8">按时间倒序</span>
+        </div>
+        <div class="ticker-list">
+          <div class="ticker-item"><span class="ticker-time">23:48</span><span class="ticker-text"><b>夜场加场确认</b>：第二批放票时间提前至次日零点，官方页面已更新。</span></div>
+          <div class="ticker-item"><span class="ticker-time">22:35</span><span class="ticker-text"><b>回应补充</b>：当事方发布第二份说明，承认部分流程存在疏漏。</span></div>
+          <div class="ticker-item"><span class="ticker-time">21:10</span><span class="ticker-text"><b>口碑采样</b>：晚间时段好评率回升至 71%，负面讨论集中在旧话题。</span></div>
+          <div class="ticker-item"><span class="ticker-time">19:52</span><span class="ticker-text"><b>联动活动</b>：夜间档名额告急，速报群提示暂缓加入等待队列。</span></div>
+          <div class="ticker-item"><span class="ticker-time">18:20</span><span class="ticker-text"><b>专题上线</b>：情报解读栏目新增“三层核对法”完整版，含图表。</span></div>
+          <div class="ticker-item"><span class="ticker-time">16:04</span><span class="ticker-text"><b>速报更正</b>：一条关于档期的早期消息已标注为“待确认”，避免误读。</span></div>
+          <div class="ticker-item"><span class="ticker-time">14:30</span><span class="ticker-text"><b>榜单更新</b>：本周口碑榜单前三位出现变动，第三名易主。</span></div>
+          <div class="ticker-item"><span class="ticker-time">11:15</span><span class="ticker-text"><b>线索征集</b>：编辑部开放日间投稿入口，收到有效线索 46 条。</span></div>
+          <div class="ticker-item"><span class="ticker-time">08:40</span><span class="ticker-text"><b>早间简报</b>：夜间累计更新 27 条，其中 9 条进入速报主区。</span></div>
+          <div class="ticker-item"><span class="ticker-time">06:02</span><span class="ticker-text"><b>交接完成</b>：夜班与早班完成交班，未处理线索已全部转入白班。</span></div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="side-card">
+          <h3>本周热度排行</h3>
+          <ol class="rank-list">
+            <li><span class="rank-num">1</span><span>跨城巡演档期调整与加场消息</span></li>
+            <li><span class="rank-num">2</span><span>口碑反转事件的三条时间线复盘</span></li>
+            <li><span class="rank-num">3</span><span>夜间档名额告急与等待队列</span></li>
+            <li><span class="rank-num">4</span><span>信息三层核对法专题解读</span></li>
+            <li><span class="rank-num">5</span><span>凌晨情报窗口与夜班值守制度</span></li>
+          </ol>
+        </div>
+        <div class="side-card">
+          <h3>值班小编的话</h3>
+          <p class="quote">“不打烊不是一个口号，而是有人真的在凌晨两点还盯着消息源。我们宁可慢十分钟，也不愿意把没核实的说法当成结论发出去。”</p>
+          <p style="font-size:.82rem;color:var(--muted);margin:.8rem 0 0">—— 51黑料24h不打烊 · 夜间情报组</p>
+        </div>
+        <div class="side-card">
+          <h3>快捷操作</h3>
+          <div class="actions-bar" style="margin-top:0">
+            <button class="mini-btn" id="copyLink">🔗 复制本页链接</button>
+            <button class="mini-btn" id="shareBtn">📤 分享提示</button>
+            <button class="mini-btn" id="submitBtn">✍ 我要投稿</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 专题深挖 -->
+  <section id="topics" style="background:var(--bg-2)">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">In-depth</span>
+          <h2>专题深挖 · 把碎片拼成完整故事</h2>
+          <p>速报负责快，专题负责透。每一条值得追的内容，我们都会单独打开一条时间线，把来龙去脉讲完整。</p>
+        </div>
+      </div>
+
+      <div class="feature" style="margin-bottom:2.4rem">
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70" alt="清晨印刷厂与报纸，象征51黑料24h不打烊专题从速报沉淀为完整报道">
+        <div>
+          <span class="eyebrow">专题一</span>
+          <h3>从一条线报到完整预判：夜间情报的十二小时</h3>
+          <p>大多数事件的起点都不是公告，而是一句模糊的抱怨、一张拍糊的截图。51黑料24h不打烊的处理流程从“记录”开始：先把时间、地点、人物、说法四项分开登记，再判断它值得进入哪一条情报主线。</p>
+          <p>接下来是交叉核对。我们通常会找到至少两个相互独立的来源，如果两方口述在细节上高度一致，才会把它标记为“待确认”。只有等到官方口径或者可验证的凭证出现，条目才会升格为正式速报。</p>
+          <ul class="kv">
+            <li>线索登记：时间、地点、人物、说法四要素分离</li>
+            <li>交叉核对：两个以上独立来源相互印证</li>
+            <li>等级标注：传闻 / 待确认 / 已核实 三级区分</li>
+            <li>持续追踪：事件未闭环前，条目保持开放状态</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>专题二 · 夜场观察：不熄灯的背后是什么</h3>
+          <p>夜晚的舆论场有着完全不同的节奏。白天是发散，夜里是收敛，很多讨论会在深夜沉淀成更具体的判断。51黑料24h不打烊把夜班作为内容结构的核心，而不是附加项。</p>
+          <p>夜班编辑的工作并不只是复制粘贴。他们要在低信噪比的环境里识别真正有信息量的线索，还要在凌晨给出一条不打扰、但足够清楚的简报。这种克制比热点本身更难维护。</p>
+          <p>如果你经常在深夜刷新页面，会发现更新频率在凌晨一点前后会有一个小高峰。这不是偶然，而是我们把交接与复盘安排在这个时间的结果。</p>
+        </div>
+        <div class="panel">
+          <h3>专题三 · 口碑风向：从情绪到理性</h3>
+          <p>口碑不是简单的“好”或“差”。51黑料24h不打烊在统计时会把讨论拆成四个维度：事实认同、态度倾向、证据强度与传播深度，再合成一根趋势线。</p>
+          <p>当争论进入第三天后，长评比例会明显上升，观点之间的差异也更聚焦。我们把这个过程称为“降温”，并认为它是判断事件是否进入理性讨论阶段的重要信号。</p>
+          <p>榜单每周更新一次，采样的时间窗口固定，避免因某一天的极端波动影响整体判断。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑榜单 -->
+  <section id="board">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Ranking</span>
+          <h2>口碑榜单 · 本周值得留意的六条</h2>
+          <p>榜单综合讨论量、证据强度与持续关注度三项指标计算，每周四晚固定更新，节假日不延期。</p>
+        </div>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="代码与屏幕，用于51黑料24h不打烊口碑榜单条目一"><span class="badge">TOP 1</span></div>
+          <div class="card-body">
+            <h3>夜场加场与档期调整事件</h3>
+            <p>讨论量连续四天居首，证据链相对完整。争议点集中在通知时效，而非事实本身。</p>
+            <div class="card-meta"><span class="tag">速报</span><button class="like-btn" data-likes="204">👍 <span>204</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=800&q=70" alt="彩色代码屏幕，用于51黑料24h不打烊口碑榜单条目二"><span class="badge">TOP 2</span></div>
+          <div class="card-body">
+            <h3>口碑反转事件的完整复盘</h3>
+            <p>信息源经过三轮更正后趋于清晰，长评占比首次超过一半，讨论质量明显提升。</p>
+            <div class="card-meta"><span class="tag">解析</span><button class="like-btn" data-likes="176">👍 <span>176</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=70" alt="相机与桌面，用于51黑料24h不打烊口碑榜单条目三"><span class="badge">TOP 3</span></div>
+          <div class="card-body">
+            <h3>联动活动夜间档名额变化</h3>
+            <p>规则简化带来参与提速，反馈集中在排队体验。官方已回应将增加夜间配额。</p>
+            <div class="card-meta"><span class="tag">速报</span><button class="like-btn" data-likes="149">👍 <span>149</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=70" alt="办公空间与屏幕，用于51黑料24h不打烊口碑榜单条目四"><span class="badge">TOP 4</span></div>
+          <div class="card-body">
+            <h3>信息核对方法的公开讨论</h3>
+            <p>读者自发整理出流程图，认为三步核对法可以复用到其他场景，实用度高。</p>
+            <div class="card-meta"><span class="tag">解析</span><button class="like-btn" data-likes="121">👍 <span>121</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=70" alt="笔记本电脑与夜晚桌面，用于51黑料24h不打烊口碑榜单条目五"><span class="badge">TOP 5</span></div>
+          <div class="card-body">
+            <h3>凌晨简报的推送节奏</h3>
+            <p>读者对“短、准、可追溯”的简报评价较高，建议继续压缩篇幅、强化时间标签。</p>
+            <div class="card-meta"><span class="tag">夜场</span><button class="like-btn" data-likes="98">👍 <span>98</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1506773090264-ac0b07293a3a?auto=format&fit=crop&w=800&q=70" alt="桌面上的手机与耳机，用于51黑料24h不打烊口碑榜单条目六"><span class="badge">TOP 6</span></div>
+          <div class="card-body">
+            <h3>投稿入口的响应速度</h3>
+            <p>日间投稿平均在两小时内收到回音，夜间则控制在四小时内，整体满意度较高。</p>
+            <div class="card-meta"><span class="tag">夜场</span><button class="like-btn" data-likes="83">👍 <span>83</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" style="background:var(--bg-2)">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Timeline</span>
+          <h2>今日时间线 · 从清晨到凌晨</h2>
+          <p>记录 51黑料24h不打烊 这一天的更新节奏，也记录我们如何把零散线索变成可读内容。</p>
+        </div>
+      </div>
+      <div class="split">
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>06:00 · 交接</span>
+            <h4>夜班与早班完成交接</h4>
+            <p>未闭环线索全部转入白班，标注优先级与最新状态。</p>
+          </div>
+          <div class="timeline-item">
+            <span>08:40 · 早间简报</span>
+            <h4>过去六小时进展汇总</h4>
+            <p>二十七条更新中筛出九条进入速报主区，其余归入背景资料。</p>
+          </div>
+          <div class="timeline-item">
+            <span>11:15 · 线索征集</span>
+            <h4>投稿入口开放</h4>
+            <p>收到有效线索四十六条，其中十二条进入核对队列。</p>
+          </div>
+          <div class="timeline-item">
+            <span>14:30 · 榜单</span>
+            <h4>口碑榜单完成本周更新</h4>
+            <p>三项指标重新计算，第三位出现变动。</p>
+          </div>
+          <div class="timeline-item">
+            <span>16:04 · 更正</span>
+            <h4>早期消息标注待确认</h4>
+            <p>为避免误读，将一条档期相关线索降级处理并公开说明。</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>18:20 · 专题</span>
+            <h4>情报解读专题上线</h4>
+            <p>补充三层核对法的完整流程图与案例对照。</p>
+          </div>
+          <div class="timeline-item">
+            <span>19:52 · 联动</span>
+            <h4>夜间档名额告急</h4>
+            <p>速报群提示暂缓加入等待队列，避免无效参与。</p>
+          </div>
+          <div class="timeline-item">
+            <span>21:10 · 采样</span>
+            <h4>晚间口碑采样完成</h4>
+            <p>好评率回升至百分之七十一，负面讨论集中于旧话题。</p>
+          </div>
+          <div class="timeline-item">
+            <span>22:35 · 回应</span>
+            <h4>当事方发布第二份说明</h4>
+            <p>承认流程存在疏漏，但未给出具体处理时间表。</p>
+          </div>
+          <div class="timeline-item">
+            <span>23:48 · 确认</span>
+            <h4>第二批放票时间提前</h4>
+            <p>官方页面已更新，速报组完成二次核对并回填信息源。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 情报解读 -->
+  <section id="insight">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Insight</span>
+          <h2>情报解读 · 把方法论讲清楚</h2>
+          <p>我们相信，持续更新的价值不只在于“快”，更在于让读者知道信息是怎么被判断的。</p>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>一、为什么要坚持 24 小时在线</h3>
+        <p>热点不会体谅上班时间。很多关键信息出现在深夜，而等到第二天上午，讨论已经定型，再补发的内容只能算追认。51黑料24h不打烊的初衷，就是让第一波判断不被时间差带偏。全天候值守意味着更长的班次、更严格的交接，也意味着编辑必须学会在信息不完整时保持克制。</p>
+        <h3>二、速报与专题如何分工</h3>
+        <p>速报追求时效，允许保留“待确认”的状态；专题追求完整，必须在事实基本稳定后动笔。两者之间不是替代关系，而是接续关系。一条线索从速报区进入专题，通常需要满足三个条件：核心事实不再变动、争议焦点已经收敛、有足够的证据支撑叙述。</p>
+        <h3>三、口碑数据怎么读</h3>
+        <p>我们不做简单的胜负判断，而是把讨论拆成四类指标：事实认同度看读者是否相信所描述的事情；态度倾向看情绪分布；证据强度看讨论中是否出现可验证的材料；传播深度看内容是否被反复引用。只有四项同时改善，才能说明口碑真正进入健康区间。</p>
+        <h3>四、读者可以做什么</h3>
+        <p>最有效的参与方式不是转发，而是补充细节。当你在现场、在群里、在官方页面看到与速报不符的信息，通过投稿入口把时间与截图一起提交，往往比一句“这不准确”更有用。51黑料24h不打烊的每一条更正，几乎都来自这样的补充。</p>
+        <div class="actions-bar">
+          <button class="mini-btn" id="toastFav">⭐ 加入我的关注</button>
+          <button class="mini-btn" id="reportBtn">🚩 反馈问题</button>
+          <button class="mini-btn" id="authorBtn">👤 查看编辑信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:var(--bg-2)">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>常见疑问 · 关于不打烊你需要知道的</h2>
+          <p>整理自读者高频提问，涉及更新节奏、信息来源与投稿方式。</p>
+        </div>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">“不打烊”具体是全天都有人值守吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>是的。51黑料24h不打烊采用三班轮值制度，夜班从晚上十点持续到次日清晨六点，期间负责线索接收、交叉核对与凌晨简报的推送。班与班之间有固定的交接记录，未完成的条目不会被搁置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">速报里的“待确认”是什么意思？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>表示该信息有独立来源，但尚未获得官方口径或可验证凭证。我们会保留这条记录，同时在后续更新中明确标注状态变化。看到“待确认”时，建议不要把它当作结论使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何提交线索，会被采纳吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>点击页面中的投稿入口，填写时间、地点、事件描述，并尽可能附上截图或链接。所有有效线索都会进入核对队列，是否采纳取决于能否完成交叉验证。日间通常两小时内回应，夜间不超过四小时。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">口碑榜单每周什么时候更新？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>固定在每周四晚间更新，采样窗口为过去七天。节假日不顺延，若遇到重大事件会追加临时榜单，并在速报流中单独说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">页面的点赞和收藏会保存吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>点赞与收藏状态保存在当前浏览器本地，刷新页面后会保留，更换设备或清理浏览器数据后会重置。它们用于表达你的偏好，也会影响我们后续内容的排序参考。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark">51</span>51黑料24h不打烊</div>
+        <p>全天候值守的实时爆料情报站，专注热门事件速报、专题深挖与口碑风向记录。我们相信速度与克制可以并存，也相信每一条信息都值得被核对。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#flash">实时速报</a></li>
+          <li><a href="#topics">专题深挖</a></li>
+          <li><a href="#board">口碑榜单</a></li>
+          <li><a href="#timeline">今日时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容原则</h4>
+        <ul>
+          <li>多源交叉核对</li>
+          <li>状态明确标注</li>
+          <li>更正公开说明</li>
+          <li>克制、不渲染</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>线索投稿：页面内投稿入口</li>
+          <li>问题反馈：页面内反馈按钮</li>
+          <li>值班时间：全天 24 小时</li>
+          <li>更新节奏：每小时滚动</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51黑料24h不打烊 · 全天候情报站</span>
+      <span>页面内容为站内编辑整理，转载需注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿入口 · 提交你的线索</h3>
+    <p>请尽量写清时间、地点与事件经过，附上可核对的截图或链接，有助于进入核对队列。</p>
+    <form id="submitForm">
+      <textarea placeholder="例如：12月3日 23:20，某地场馆临时调整入场顺序，现场通知截图如下……" required></textarea>
+      <button class="btn btn-primary" type="submit" style="margin-top:.9rem">提交线索</button>
+    </form>
+  </div>
+</div>
+
+<!-- 举报弹窗 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">反馈问题</h3>
+    <p>如果发现内容事实有误、时间标注错误或表述不当，请选择对应类型，我们会尽快复核。</p>
+    <form id="reportForm">
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.8rem">
+        <label class="chip"><input type="radio" name="rtype" value="事实有误" hidden>事实有误</label>
+        <label class="chip"><input type="radio" name="rtype" value="时间不准" hidden>时间不准</label>
+        <label class="chip"><input type="radio" name="rtype" value="表述不当" hidden>表述不当</label>
+      </div>
+      <textarea placeholder="请补充具体位置与说明（可选）"></textarea>
+      <button class="btn btn-primary" type="submit" style="margin-top:.9rem">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<!-- 作者信息弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">编辑信息</h3>
+    <dl class="modal-cols">
+      <div><dt>值班组</dt><dd>夜间情报组</dd></div>
+      <div><dt>班次</dt><dd>22:00 – 06:00</dd></div>
+      <div><dt>负责栏目</dt><dd>实时速报、凌晨简报</dd></div>
+      <div><dt>核对方式</dt><dd>多源交叉 + 时间戳比对</dd></div>
+    </dl>
+    <p style="margin-top:.4rem">夜间情报组主要负责后半夜的线索接收与交叉验证，同时维护速报流的排序逻辑。若你提交的线索在凌晨被采纳，回应通常由该组完成。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '×' : '☰';
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('#desktopNav a');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= y) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var span = btn.querySelector('span');
+      var cur = parseInt(span.textContent, 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        span.textContent = cur - 1;
+      } else {
+        btn.classList.add('on');
+        span.textContent = cur + 1;
+        toast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★' : '☆';
+      toast(on ? '已收藏，可在本页持续关注' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#flashGrid .card'));
+  var chips = document.querySelectorAll('#filters .chip');
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.key + ' ' + card.innerText).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 弹窗通用 */
+  function openModal(id){ document.getElementById(id).classList.add('show'); }
+  function closeAll(){
+    document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeAll);
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeAll(); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeAll(); });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.getElementById('authorBtn').addEventListener('click', function(){ openModal('authorModal'); });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeAll();
+    this.reset();
+    toast('线索已提交，值班编辑会尽快核对');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeAll();
+    this.reset();
+    toast('反馈已收到，感谢你的指正');
+  });
+  document.querySelectorAll('#reportForm .chip').forEach(function(lb){
+    lb.addEventListener('click', function(){
+      document.querySelectorAll('#reportForm .chip').forEach(function(x){ x.style.background=''; x.style.color=''; });
+      lb.style.background = '#e2385f';
+      lb.style.color = '#fff';
+    });
+  });
+
+  /* 收藏关注 */
+  var favBtn = document.getElementById('toastFav');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('done');
+    favBtn.textContent = on ? '⭐ 已加入关注' : '⭐ 加入我的关注';
+    toast(on ? '已加入关注列表' : '已移出关注列表');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }catch(err){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, text: '51黑料24h不打烊 · 全天候实时情报站', url: location.href})
+        .then(function(){ toast('已调起分享面板'); })
+        .catch(function(){ toast('可复制页面链接分享给朋友'); });
+    } else {
+      toast('可复制页面链接分享给朋友');
+    }
+  });
+})();
+</script>
+</body>
+</html>
