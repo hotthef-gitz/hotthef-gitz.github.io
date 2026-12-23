@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蓝颜tv_蓝颜tv直播频道_蓝颜tv家庭观影指南</title>
+<meta name="description" content="蓝颜tv专注家庭与个人端影视直播与点播体验，提供蓝颜tv频道导航、蓝颜tv家庭观影指南、热门片单与使用技巧，内容每日更新，适合大屏与移动端同步观看。">
+<meta name="keywords" content="蓝颜tv,蓝颜tv直播,蓝颜tv官网,家庭观影,大屏投屏">
+<meta name="theme-color" content="#12233f">
+<link rel="canonical" href="https://www.lanyantv.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="蓝颜tv_蓝颜tv直播频道_蓝颜tv家庭观影指南">
+<meta property="og:description" content="蓝颜tv专注家庭与个人端影视直播与点播体验，提供频道导航、片单推荐与大屏投屏技巧。">
+<meta property="og:site_name" content="蓝颜tv">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蓝颜tv",
+  "url": "https://www.lanyantv.example/",
+  "inLanguage": "zh-CN",
+  "description": "蓝颜tv家庭观影与直播频道官方信息页面，包含频道导航、片单推荐、投屏技巧与常见问题。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "蓝颜tv",
+    "logo": "https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=200&q=60"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1a4fd6;
+  --brand-deep:#12233f;
+  --brand-soft:#e8eefc;
+  --accent:#f2b23a;
+  --ink:#1b2333;
+  --ink-soft:#4c5768;
+  --line:#dfe4ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,35,63,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px;}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-weight:800;font-size:1.35rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);}
+.main-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-deep),#1d3f7a 60%,var(--brand));
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(242,178,58,.28),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;}
+.hero p{color:#d8e2f6;font-size:1.02rem;}
+.hero .badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:11px;font-weight:600;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.btn-primary{background:var(--accent);color:#3a2a04;}
+.btn-primary:hover{box-shadow:0 10px 22px rgba(242,178,58,.34);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.22);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.8rem;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;}
+.hero-stats span{font-size:.8rem;color:#c8d5ee;}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-title{text-align:center;margin-bottom:2.2rem;}
+.section-title p{color:var(--ink-soft);max-width:44rem;margin:0 auto;}
+.section-title .kicker{
+  color:var(--brand);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;
+}
+.alt-bg{background:#fff;}
+
+/* cards */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(18,35,63,.14);border-color:#c3d1ee;}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dfe5f2;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,35,63,.82);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4rem;font-size:1.05rem;}
+.card-body p{color:var(--ink-soft);font-size:.9rem;margin-bottom:.9rem;}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .78rem;font-size:.8rem;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:center;margin-bottom:1.8rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;box-shadow:var(--shadow);min-width:230px;flex:0 1 300px;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;flex:1;background:transparent;color:var(--ink);}
+.search-box input::placeholder{color:#96a1b5;}
+.empty-note{text-align:center;color:var(--ink-soft);font-size:.9rem;padding:1rem;display:none;}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  box-shadow:var(--shadow);border-left:4px solid var(--brand);
+}
+.feature h3{margin-bottom:.35rem;}
+.feature p{color:var(--ink-soft);font-size:.92rem;margin:0;}
+
+/* step timeline */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);position:relative;}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:var(--brand-soft);
+  position:absolute;right:.9rem;top:.6rem;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem;}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+
+/* article / quote */
+.article-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:2rem;align-items:start;}
+.article p{color:var(--ink-soft);}
+.aside-panel{
+  background:linear-gradient(160deg,var(--brand-deep),#1d3f7a);color:#fff;border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.aside-panel h3{color:#fff;}
+.aside-panel ul li{
+  padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:.9rem;color:#dbe4f5;
+}
+.aside-panel ul li:last-child{border-bottom:none;}
+
+/* reviews */
+.review-list{display:grid;gap:1rem;}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.review-head{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem;}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;
+}
+.review-head strong{font-size:.94rem;}
+.review-head span{font-size:.78rem;color:var(--ink-soft);display:block;}
+.review p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .8rem;}
+.review-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f2f5fb;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .8rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);background:#fff;}
+.act-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.act-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act-btn.on.fav{background:var(--accent);border-color:var(--accent);color:#3a2a04;}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.96rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .ico{transition:transform .25s;color:var(--brand);font-size:1.1rem;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);padding-bottom:1rem;margin:0;}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#2a63e0 55%,var(--brand-deep));
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);text-align:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#dce5f7;max-width:46rem;margin:0 auto 1.4rem;}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#c3cfe4;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer li{font-size:.86rem;padding:.22rem 0;color:#a9b8d2;}
+.site-footer li a:hover{color:var(--accent);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8d9db9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:100;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(26,79,214,.36);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-deep);}
+.back-top:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .article-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 12px 24px rgba(18,35,63,.1);
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;padding:.5rem 0;}
+  .main-nav a{padding:.75rem 1.2rem;border-radius:0;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .feature-list{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .hero-stats strong{font-size:1.15rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>蓝颜tv</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#channels">频道导航</a></li>
+        <li><a href="#picks">热门片单</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#voices">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">家庭影音 · 大屏优先 · 每日更新</span>
+        <h1>蓝颜tv：把客厅变成专属影院的观影方式</h1>
+        <p>蓝颜tv围绕家庭与个人两端设备打造一致的观看体验，频道编排清晰、片单更新及时、投屏连接稳定。打开蓝颜tv，既能按兴趣筛选内容，也能按时间安排整晚的观看节奏，让每一块屏幕都物尽其用。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看热门片单</a>
+          <a class="btn btn-ghost" href="#guide">了解使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>180+</strong><span>精选频道分类</span></div>
+          <div><strong>1200+</strong><span>片单持续更新</span></div>
+          <div><strong>4K</strong><span>大屏画质适配</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=70" alt="客厅大屏播放蓝颜tv家庭观影场景，沙发上摆放遥控器与饮品" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="channels" class="alt-bg">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">Channel</span>
+        <h2>蓝颜tv频道导航</h2>
+        <p>把庞大的内容库拆成几个容易理解的入口，是蓝颜tv频道设计的第一原则。无论你关心影视剧集、纪实内容还是家庭娱乐，都可以在对应频道里快速找到合适的节目。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="蓝颜tv影视剧场频道，电影放映厅座椅与银幕画面" loading="lazy" width="700" height="394"><span class="card-tag">影视剧场</span></div>
+          <div class="card-body">
+            <h3>影视剧场频道</h3>
+            <p>按年代、题材与口碑整理的剧集与电影列表，适合周末整段观看。蓝颜tv会在系列作品间保留关联提示，避免观看顺序混乱。</p>
+            <div class="card-foot"><span>每日 20:00 更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="蓝颜tv纪实探索频道，地球与星空主题纪录内容封面" loading="lazy" width="700" height="394"><span class="card-tag">纪实探索</span></div>
+          <div class="card-body">
+            <h3>纪实探索频道</h3>
+            <p>自然、科技、城市与人物的长线纪录内容，节奏舒缓，适合家庭共同观看。蓝颜tv为每部作品补充时长与适看年龄提示。</p>
+            <div class="card-foot"><span>每日 12:00 更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=700&q=70" alt="蓝颜tv家庭娱乐频道，儿童与亲子互动节目画面" loading="lazy" width="700" height="394"><span class="card-tag">家庭娱乐</span></div>
+          <div class="card-body">
+            <h3>家庭娱乐频道</h3>
+            <p>亲子动画、音乐现场与轻综艺的组合入口，控制单集时长，方便家长安排孩子的观看时间，蓝颜tv提供定时播放提醒。</p>
+            <div class="card-foot"><span>每日 09:00 更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=700&q=70" alt="蓝颜tv体育竞技频道，球场灯光与观众席氛围画面" loading="lazy" width="700" height="394"><span class="card-tag">体育竞技</span></div>
+          <div class="card-body">
+            <h3>体育竞技频道</h3>
+            <p>赛事集锦、技术解析与专题回顾，覆盖球类与户外运动项目。蓝颜tv在大赛期间会集中整理看点，方便一键回放。</p>
+            <div class="card-foot"><span>赛事期间实时更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="蓝颜tv音乐现场频道，舞台灯光与现场演出瞬间" loading="lazy" width="700" height="394"><span class="card-tag">音乐现场</span></div>
+          <div class="card-body">
+            <h3>音乐现场频道</h3>
+            <p>演唱会片段、器乐演奏与城市声音记录，画质与音轨同时优化。蓝颜tv建议搭配外接音箱以获得更完整的声场表现。</p>
+            <div class="card-foot"><span>每周五 21:00 更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="蓝颜tv少儿启蒙频道，孩子观看启蒙动画的场景" loading="lazy" width="700" height="394"><span class="card-tag">少儿启蒙</span></div>
+          <div class="card-body">
+            <h3>少儿启蒙频道</h3>
+            <p>面向学龄前与小学阶段的动画、儿歌与科普短片，蓝颜tv在页面上标注内容类型，帮助家长快速判断是否适合孩子。</p>
+            <div class="card-foot"><span>每日 07:30 更新</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">Programs</span>
+        <h2>蓝颜tv热门片单与筛选</h2>
+        <p>下面的片单会随着观看偏好调整排序。你可以使用标签筛选或直接输入关键词，页面会即时反馈匹配结果，让蓝颜tv的内容查找更直接。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名、类型或时长" aria-label="搜索蓝颜tv片单">
+          <button class="chip" id="searchClear" type="button">清空</button>
+        </div>
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="剧集" type="button">剧集</button>
+        <button class="chip" data-filter="电影" type="button">电影</button>
+        <button class="chip" data-filter="纪录" type="button">纪录</button>
+        <button class="chip" data-filter="少儿" type="button">少儿</button>
+        <button class="chip" data-filter="音乐" type="button">音乐</button>
+      </div>
+
+      <div class="grid grid-4" id="programGrid">
+        <article class="card" data-type="剧集" data-title="长河落日时 家庭年代剧集">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv年代剧集《长河落日时》剧照，黄昏江边小镇剪影" loading="lazy" width="600" height="338"><span class="card-tag">剧集</span></div>
+          <div class="card-body">
+            <h3>长河落日时</h3>
+            <p>十二集家庭年代剧，讲述三代人在小镇上的日常变迁，节奏克制，适合与家人一起观看。</p>
+            <div class="card-foot"><span>45 分钟/集</span><span>·</span><span>家庭</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="电影" data-title="夜航灯塔 悬疑电影">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv悬疑电影《夜航灯塔》海报感画面，海雾中的灯塔光束" loading="lazy" width="600" height="338"><span class="card-tag">电影</span></div>
+          <div class="card-body">
+            <h3>夜航灯塔</h3>
+            <p>海边小镇的一桩旧案，在夜航船只的灯影里被重新翻开，蓝颜tv独家整理导演访谈片段。</p>
+            <div class="card-foot"><span>118 分钟</span><span>·</span><span>悬疑</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="纪录" data-title="城市呼吸 纪录系列">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv纪录片《城市呼吸》画面，清晨城市街道与骑行人群" loading="lazy" width="600" height="338"><span class="card-tag">纪录</span></div>
+          <div class="card-body">
+            <h3>城市呼吸</h3>
+            <p>用四集篇幅记录一座城市从清晨到深夜的节奏变化，蓝颜tv为其补充了拍摄地标注。</p>
+            <div class="card-foot"><span>52 分钟/集</span><span>·</span><span>人文</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="少儿" data-title="小北的云朵实验室 少儿科普">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv少儿节目《小北的云朵实验室》画面，孩子观察云朵形状" loading="lazy" width="600" height="338"><span class="card-tag">少儿</span></div>
+          <div class="card-body">
+            <h3>小北的云朵实验室</h3>
+            <p>把天气与自然现象做成小实验，每集八分钟，蓝颜tv建议家长陪同并做延伸提问。</p>
+            <div class="card-foot"><span>8 分钟/集</span><span>·</span><span>科普</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="音乐" data-title="潮汐现场 音乐现场">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv音乐现场《潮汐现场》画面，海边舞台与现场灯光" loading="lazy" width="600" height="338"><span class="card-tag">音乐</span></div>
+          <div class="card-body">
+            <h3>潮汐现场</h3>
+            <p>海边舞台的现场演出合辑，收录器乐、民谣与电子三种风格的完整段落，适合周末夜晚播放。</p>
+            <div class="card-foot"><span>60 分钟</span><span>·</span><span>现场</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="剧集" data-title="白露之后 都市剧集">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv都市剧集《白露之后》画面，城市夜景与窗边人物" loading="lazy" width="600" height="338"><span class="card-tag">剧集</span></div>
+          <div class="card-body">
+            <h3>白露之后</h3>
+            <p>一栋老楼里几户人家的重逢故事，台词细密，适合喜欢生活流的观众慢慢品味。</p>
+            <div class="card-foot"><span>42 分钟/集</span><span>·</span><span>都市</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="纪录" data-title="深海二十四小时 纪录">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv纪录片《深海二十四小时》画面，深蓝色海水与光线" loading="lazy" width="600" height="338"><span class="card-tag">纪录</span></div>
+          <div class="card-body">
+            <h3>深海二十四小时</h3>
+            <p>以一天为时间轴观察深海生态，画面安静而层次丰富，蓝颜tv推荐在大屏设备上播放。</p>
+            <div class="card-foot"><span>48 分钟</span><span>·</span><span>自然</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="电影" data-title="第七个夏天 电影">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv电影《第七个夏天》画面，夏末夕阳下的稻田" loading="lazy" width="600" height="338"><span class="card-tag">电影</span></div>
+          <div class="card-body">
+            <h3>第七个夏天</h3>
+            <p>关于离别与重逢的成长故事，情绪来得缓慢却扎实，适合与朋友一起看完再聊。</p>
+            <div class="card-foot"><span>104 分钟</span><span>·</span><span>成长</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="少儿" data-title="纸飞机天气预报 少儿动画">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv少儿动画《纸飞机天气预报》画面，孩子放飞纸飞机" loading="lazy" width="600" height="338"><span class="card-tag">少儿</span></div>
+          <div class="card-body">
+            <h3>纸飞机天气预报</h3>
+            <p>用纸飞机的飞行路线介绍风向与气温，配乐轻快，蓝颜tv把它放在午间时段的推荐位。</p>
+            <div class="card-foot"><span>6 分钟/集</span><span>·</span><span>动画</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="音乐" data-title="山间收音机 音乐纪录">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv音乐纪录《山间收音机》画面，山谷里的收音机与乐谱" loading="lazy" width="600" height="338"><span class="card-tag">音乐</span></div>
+          <div class="card-body">
+            <h3>山间收音机</h3>
+            <p>跟随一支民谣组合走进山谷，记录采风与排练的全过程，蓝颜tv收录了完整歌单。</p>
+            <div class="card-foot"><span>55 分钟</span><span>·</span><span>民谣</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="电影" data-title="逆风航线 电影">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv电影《逆风航线》画面，云层之上的机翼与晨光" loading="lazy" width="600" height="338"><span class="card-tag">电影</span></div>
+          <div class="card-body">
+            <h3>逆风航线</h3>
+            <p>一支国际航线的紧急处置故事，细节扎实，蓝颜tv在片尾附加了真实案例的背景说明。</p>
+            <div class="card-foot"><span>126 分钟</span><span>·</span><span>剧情</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="剧集" data-title="旧书街十七号 剧集">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=70" alt="蓝颜tv剧集《旧书街十七号》画面，书架与旧书街招牌" loading="lazy" width="600" height="338"><span class="card-tag">剧集</span></div>
+          <div class="card-body">
+            <h3>旧书街十七号</h3>
+            <p>围绕一家旧书店展开的连环故事，每集独立成章又彼此呼应，蓝颜tv推荐按集顺序观看。</p>
+            <div class="card-foot"><span>38 分钟/集</span><span>·</span><span>群像</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的片单，请更换关键词或筛选标签后再试。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">Guide</span>
+        <h2>蓝颜tv使用指南：从打开到稳定观看</h2>
+        <p>蓝颜tv在设备端做了较多适配工作，但初次使用仍建议按顺序完成几个基础设置，这样后续换设备、换网络时都不需要重新摸索。</p>
+      </div>
+
+      <div class="steps" style="margin-bottom:2.4rem">
+        <div class="step">
+          <h3>选设备</h3>
+          <p>先确定主要观看设备：客厅大屏、平板或手机。蓝颜tv的频道排列会依据屏幕尺寸自动调整。</p>
+        </div>
+        <div class="step">
+          <h3>连网络</h3>
+          <p>优先使用有线或 5GHz 无线网络，蓝颜tv在高码率内容下建议保持稳定带宽，减少缓冲。</p>
+        </div>
+        <div class="step">
+          <h3>设偏好</h3>
+          <p>在蓝颜tv的个人设置里勾选常看类型与观看时段，首页推荐会更贴近日常习惯。</p>
+        </div>
+        <div class="step">
+          <h3>试投屏</h3>
+          <p>确认设备处于同一网络后发起投屏，蓝颜tv会记住上次使用的屏幕，下次一键连接。</p>
+        </div>
+      </div>
+
+      <div class="feature-list">
+        <div class="feature">
+          <h3>大屏画质自适应</h3>
+          <p>蓝颜tv会根据屏幕尺寸与设备性能自动切换清晰度档位，避免手动调整。在大屏上观看纪录片与音乐现场时，画面层次与暗部细节都能保留下来。</p>
+        </div>
+        <div class="feature">
+          <h3>音轨与字幕模式</h3>
+          <p>支持原声与配音音轨切换、字幕字号与背景透明度调节。蓝颜tv把常用字幕样式保存在本地，换设备后仍可保留个人偏好设置。</p>
+        </div>
+        <div class="feature">
+          <h3>观看进度同步</h3>
+          <p>手机看到一半，回家在大屏上继续播放，进度会自动对齐。蓝颜tv对系列作品还会记录当前集数，避免重复查找。</p>
+        </div>
+        <div class="feature">
+          <h3>家庭观看时段</h3>
+          <p>可以为不同成员设置观看时段与内容范围，蓝颜tv会在超出时段时给出温和提示，帮助家庭安排作息。</p>
+        </div>
+        <div class="feature">
+          <h3>离线缓存管理</h3>
+          <p>支持在移动端提前缓存部分内容，蓝颜tv会显示存储占用并保留最近缓存的列表，方便随时清理。</p>
+        </div>
+        <div class="feature">
+          <h3>播放提醒与收藏</h3>
+          <p>收藏的片单在更新或到期前会收到提醒。蓝颜tv把提醒频率控制得克制，不会打扰正常使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">Insight</span>
+        <h2>蓝颜tv如何理解家庭观影的节奏</h2>
+      </div>
+      <div class="article-grid">
+        <div class="article">
+          <p>家庭观影并不是把大屏打开、随便点一部那么简单。一天里的不同时间，家里人对内容的需求完全不同：清晨适合轻快短小的节目，下午适合与孩子一起看的知识类内容，晚餐后则更倾向于可以沉浸其中的剧集和电影。蓝颜tv的频道编排正是围绕这个节奏展开，把时长、类型和适看年龄作为排序的重要依据。</p>
+          <p>另一个容易被忽略的环节是切换成本。很多人最终放弃某个平台，不是因为内容少，而是因为找内容太费劲。蓝颜tv把频道入口控制在六个一级分类内，二级页面按标签聚合，用户在两三次点击之内基本能找到方向。这样的结构看起来简单，实际上依赖大量前期整理工作。</p>
+          <p>蓝颜tv还特别关注跨设备的连续性。客厅大屏负责长时间的沉浸观看，手机与平板承担碎片时间。两者之间最重要的不是画质一致，而是“从哪儿接着看”这一件事足够顺畅。进度同步、收藏同步和播放偏好同步，构成了蓝颜tv体验里最不起眼但最常用的部分。</p>
+          <p>在内容更新方面，蓝颜tv坚持每日固定时段更新频道与片单，周末会增加音乐现场和纪录片的专题整理。更新频率不必追求数量，而是让家庭成员形成可预期的观看习惯，知道什么时间大概会有新内容出现。</p>
+          <p>最后是观看环境的建议。大屏亮度不宜过低，声音建议外接音箱，蓝颜tv的片单页面上标注了推荐的音轨类型，帮助用户提前判断是否需要调整设备设置。这些细节看上去琐碎，却决定了一部内容能否被完整看完。</p>
+        </div>
+        <aside class="aside-panel">
+          <h3>近期观看提示</h3>
+          <ul>
+            <li>本周五晚 21:00，音乐现场频道上新《潮汐现场》完整版。</li>
+            <li>纪录频道《深海二十四小时》新增拍摄手记，可在详情页展开阅读。</li>
+            <li>少儿频道午间时段调整为 12:30，与午休节奏对齐。</li>
+            <li>蓝颜tv大屏端新增字幕背景透明度调节，位于播放设置第二页。</li>
+            <li>使用支持 5GHz 无线网络的设备可明显减少高码率内容缓冲。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt-bg">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">Voices</span>
+        <h2>蓝颜tv用户口碑与互动</h2>
+        <p>以下内容来自蓝颜tv社区的最新讨论整理，点击互动按钮可以记录你的态度，状态会即时显示在页面上。</p>
+      </div>
+      <div class="review-list" id="reviewList">
+        <article class="review">
+          <div class="review-head">
+            <span class="avatar">林</span>
+            <div><strong>林知远</strong><span>使用 14 个月 · 大屏为主</span></div>
+          </div>
+          <p>家里电视用了两年，一直没有找到合适的频道组织方式，直到换成蓝颜tv。最直观的变化是找内容的时间少了，晚上八点以后基本可以直接进频道看，不再翻来翻去。投屏那一步也很稳，老人也会用。</p>
+          <div class="review-actions">
+            <button class="act-btn like" type="button" data-count="128">👍 有帮助 <span class="num">128</span></button>
+            <button class="act-btn fav" type="button">⭐ 收藏</button>
+            <button class="act-btn copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <span class="avatar">周</span>
+            <div><strong>周以澄</strong><span>使用 8 个月 · 移动端为主</span></div>
+          </div>
+          <p>通勤路上用手机看一半，回家接着用平板继续，进度对得上这点非常省心。蓝颜tv的字幕大小调节也很细致，晚上调暗屏幕看也不刺眼。希望以后能增加更多纪录片分类标签。</p>
+          <div class="review-actions">
+            <button class="act-btn like" type="button" data-count="86">👍 有帮助 <span class="num">86</span></button>
+            <button class="act-btn fav" type="button">⭐ 收藏</button>
+            <button class="act-btn copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <span class="avatar">陈</span>
+            <div><strong>陈叙白</strong><span>使用 6 个月 · 家庭共享</span></div>
+          </div>
+          <p>家里有两个孩子，最看重的是内容提示是否清楚。蓝颜tv在少儿频道里标了适看年龄和单集时长，我们约好每天看两集，执行起来没有争议。家庭观看时段这个功能帮了很大忙。</p>
+          <div class="review-actions">
+            <button class="act-btn like" type="button" data-count="154">👍 有帮助 <span class="num">154</span></button>
+            <button class="act-btn fav" type="button">⭐ 收藏</button>
+            <button class="act-btn copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <span class="avatar">许</span>
+            <div><strong>许南乔</strong><span>使用 11 个月 · 音乐现场爱好者</span></div>
+          </div>
+          <p>音乐现场频道更新节奏很稳，每周五晚上基本都能等到新内容。蓝颜tv附带的歌单整理特别实用，看完可以直接把喜欢的曲目记下来。接上音箱以后，现场感比预想中好很多。</p>
+          <div class="review-actions">
+            <button class="act-btn like" type="button" data-count="97">👍 有帮助 <span class="num">97</span></button>
+            <button class="act-btn fav" type="button">⭐ 收藏</button>
+            <button class="act-btn copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">FAQ</span>
+        <h2>蓝颜tv常见问题</h2>
+        <p>整理自蓝颜tv使用过程中的高频提问，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蓝颜tv支持哪些设备？<span class="ico">+</span></button>
+          <div class="faq-a"><p>蓝颜tv覆盖智能电视、投影设备、平板与手机端。大屏端与移动端共用同一套频道结构，收藏与观看进度可以同步，换设备后不需要重新查找内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么投屏时偶尔出现延迟？<span class="ico">+</span></button>
+          <div class="faq-a"><p>多数情况与无线网络干扰有关。建议让手机与电视处于同一 5GHz 网络，并尽量缩短两者之间的墙体距离。蓝颜tv会在投屏前检测网络状态并给出提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">少儿内容如何判断是否合适？<span class="ico">+</span></button>
+          <div class="faq-a"><p>蓝颜tv少儿频道为每部内容标注适看年龄与单集时长，并在详情页说明内容类型。家长可结合家庭观看时段功能，为孩子设置每日可观看的时间范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的片单会过期吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>收藏记录会长期保存，但部分内容存在版权期限。蓝颜tv会在内容到期前通过提醒通知，并在片单页面上显示到期时间，方便提前安排观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何减少夜间观看时的屏幕眩光？<span class="ico">+</span></button>
+          <div class="faq-a"><p>建议开启播放设置中的低亮度模式，并适当调低字幕背景透明度。蓝颜tv还提供暖色夜间滤镜，可在播放页面第二页选项中开启。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">频道内容多久更新一次？<span class="ico">+</span></button>
+          <div class="faq-a"><p>蓝颜tv各频道按固定时段每日更新，音乐现场与纪录片专题在周末增加整理。具体时间可在频道页顶部查看，更新后首页推荐位会同步调整。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>开始你的蓝颜tv观影计划</h2>
+        <p>从频道导航选一个入口，挑一部今天想看的片单，蓝颜tv帮你把找内容的时间省下来，留给真正值得沉浸的故事与现场。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#channels">进入频道导航</a>
+          <a class="btn btn-ghost" href="#picks">浏览热门片单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>蓝颜tv</h4>
+        <p style="font-size:.86rem;color:#a9b8d2;margin:0">蓝颜tv是面向家庭与个人观看场景的影音频道平台，围绕频道导航、片单筛选与多设备同步持续优化观看体验。</p>
+      </div>
+      <div>
+        <h4>频道</h4>
+        <ul>
+          <li><a href="#channels">影视剧场</a></li>
+          <li><a href="#channels">纪实探索</a></li>
+          <li><a href="#channels">家庭娱乐</a></li>
+          <li><a href="#channels">音乐现场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用</h4>
+        <ul>
+          <li><a href="#guide">设备适配</a></li>
+          <li><a href="#guide">投屏连接</a></li>
+          <li><a href="#guide">观看时段</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注</h4>
+        <ul>
+          <li><a href="#voices">用户口碑</a></li>
+          <li><a href="#picks">本周片单</a></li>
+          <li><a href="#story">观看提示</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蓝颜tv · 页面内容为平台频道介绍与使用说明</span>
+      <span>蓝颜tv 家庭观影频道</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 片单筛选与搜索
+  var chips=document.querySelectorAll('.filter-bar .chip[data-filter]');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#programGrid .card'));
+  var emptyNote=document.getElementById('emptyNote');
+  var searchInput=document.getElementById('searchInput');
+  var searchClear=document.getElementById('searchClear');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var type=card.getAttribute('data-type');
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var okType=(activeFilter==='all'||type===activeFilter);
+      var okKw=(kw===''||title.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      if(okType&&okKw){card.style.display='';visible++;}
+      else{card.style.display='none';}
+    });
+    emptyNote.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchClear.addEventListener('click',function(){
+    searchInput.value='';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  // 点赞、收藏、复制
+  document.getElementById('reviewList').addEventListener('click',function(e){
+    var btn=e.target.closest('.act-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num=btn.querySelector('.num');
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        num.textContent=base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('on');
+        num.textContent=base+1;
+        showToast('感谢你的反馈，已记录点赞');
+      }
+    }else if(btn.classList.contains('fav')){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'⭐ 已收藏':'⭐ 收藏';
+      showToast(on?'已加入你的收藏片单':'已从收藏片单移除');
+    }else if(btn.classList.contains('copy')){
+      var link=location.origin+location.pathname+'#voices';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  // FAQ 展开折叠
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q) return;
+    var item=q.parentElement;
+    var panel=item.querySelector('.faq-a');
+    var isOpen=item.classList.contains('open');
+    if(isOpen){
+      item.classList.remove('open');
+      q.setAttribute('aria-expanded','false');
+      panel.style.maxHeight='0px';
+    }else{
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      panel.style.maxHeight=panel.scrollHeight+'px';
+    }
+  });
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
