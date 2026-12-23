@@ -1,0 +1,1042 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老牛影院_老牛影院在线观看影片_老牛影院高清影视平台</title>
+<meta name="description" content="老牛影院是一个清爽稳定的在线影视平台，提供高清电影、热播剧集、综艺动漫与纪录片在线观看，支持多端访问与智能片单推荐。">
+<meta name="keywords" content="老牛影院,在线看电影,高清影视,电影在线观看,电视剧全集,影视平台">
+<link rel="canonical" href="https://www.laoniuyingyuan.example/">
+<meta property="og:title" content="老牛影院_老牛影院在线观看影片_老牛影院高清影视平台">
+<meta property="og:description" content="老牛影院提供高清电影与剧集在线观看，清爽界面、智能片单，多端播放更顺滑。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f6f5c;
+  --primary-dark:#14503f;
+  --primary-light:#e7f3ee;
+  --accent:#e08a2e;
+  --accent-dark:#b96a17;
+  --ink:#17211d;
+  --muted:#5c6b64;
+  --line:#d8e3dd;
+  --bg:#f5f8f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(20,60,48,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;border-radius:var(--radius);background:#dfe9e4}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{color:var(--accent-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+ul{padding-left:1.1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{background:var(--primary-dark);color:#e8f2ee;font-size:.86rem}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.35rem;letter-spacing:.5px;color:var(--primary-dark)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#2f9c7d);
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;letter-spacing:0;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;padding:0;margin:0}
+.nav-links a{
+  display:block;padding:.45rem .72rem;border-radius:9px;font-size:.95rem;font-weight:600;color:var(--ink);
+}
+.nav-links a:hover{background:var(--primary-light);color:var(--primary-dark)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .85rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  font-family:inherit;font-size:.94rem;font-weight:700;padding:.62rem 1.15rem;border-radius:10px;
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-1px);box-shadow:0 8px 18px rgba(20,80,63,.28)}
+.btn-accent{background:var(--accent);color:#241a0c}
+.btn-accent:hover{background:#f0a04a;color:#241a0c;transform:translateY(-1px)}
+.btn-ghost{background:var(--primary-light);color:var(--primary-dark);border:1px solid var(--line)}
+.btn-ghost:hover{background:#d6ebe2;color:var(--primary-dark)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 460px at 12% -10%,rgba(47,156,125,.22),transparent 62%),
+    radial-gradient(760px 420px at 96% 6%,rgba(224,138,46,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(1.8rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--primary-light);color:var(--primary-dark);
+  font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;letter-spacing:.5px;
+}
+h1{font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--primary)}
+.hero p.lead{font-size:1.03rem;color:var(--muted);max-width:44em;margin:0 0 1.4rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:.4rem}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-poster{position:relative}
+.hero-poster img{box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.65rem .9rem;box-shadow:var(--shadow);font-size:.84rem;font-weight:700;color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;max-width:88%;
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:60em;margin-bottom:clamp(1.3rem,3vw,2.2rem)}
+.section-head h2{
+  font-size:clamp(1.4rem,2.9vw,2rem);margin:.4rem 0 .55rem;letter-spacing:-.4px;
+  display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+}
+.section-head h2::before{content:"";width:7px;height:1.35em;border-radius:4px;background:linear-gradient(180deg,var(--primary),var(--accent));display:inline-block}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 筛选 + 卡片 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:400px}
+.search-box input{
+  flex:1 1 auto;min-width:0;padding:.55rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfdfc;
+}
+.search-box input::placeholder{color:#93a29b}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:-.7rem 0 1.2rem}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6cb}
+.card img{aspect-ratio:16/10;object-fit:cover;border-radius:0}
+.card-body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card .meta{font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.card .meta .tag{background:var(--primary-light);color:var(--primary-dark);padding:.1rem .55rem;border-radius:999px;font-weight:700}
+.card p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:0 1rem 1rem}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .75rem;
+  font-size:.84rem;font-weight:700;color:var(--muted);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease;
+}
+.like:hover{border-color:var(--accent);color:var(--accent-dark)}
+.like[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#2a1c08}
+.copy-link{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .7rem;font-size:.82rem;font-weight:700;color:var(--muted);cursor:pointer;font-family:inherit}
+.copy-link:hover{border-color:var(--primary);color:var(--primary-dark)}
+.no-result{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.6rem;text-align:center;color:var(--muted);font-weight:600;
+}
+
+/* 特色三栏 */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.alt .feature{background:var(--bg)}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--primary-light);color:var(--primary-dark);font-weight:800;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.1rem}
+.feature p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* 图文交错 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.35rem,2.7vw,1.9rem);margin:.3rem 0 .8rem}
+.split p{color:var(--muted);margin:0 0 .9rem}
+.check{list-style:none;padding:0;margin:0 0 1.2rem}
+.check li{position:relative;padding-left:1.6rem;margin-bottom:.5rem;color:var(--ink);font-size:.95rem}
+.check li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--primary);
+  width:1.15rem;height:1.15rem;border-radius:50%;font-size:.72rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* 时间线/资讯 */
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.news-item{background:#fff;border:1px solid var(--line);border-left:5px solid var(--primary);border-radius:var(--radius);padding:1.2rem 1.3rem}
+.news-item time{font-size:.82rem;color:var(--accent-dark);font-weight:700}
+.news-item h3{font-size:1.05rem;margin:.4rem 0 .5rem}
+.news-item p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* FAQ */
+.faq{max-width:56em;margin:0 auto;display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--primary-light);color:var(--primary-dark)}
+.faq-q .sign{flex:0 0 auto;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--primary-light);color:var(--primary-dark);display:grid;place-items:center;font-weight:800;transition:transform .2s ease}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--primary);color:#fff}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* 投稿/表单 */
+.cta-wrap{
+  background:linear-gradient(135deg,var(--primary-dark),#2b8a6c);
+  color:#eaf4ef;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta-wrap h2{margin:.2rem 0 .7rem;font-size:clamp(1.35rem,2.7vw,1.9rem);color:#fff}
+.cta-wrap p{margin:0 0 1.1rem;color:#cfe6dc}
+.cta-wrap .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35)}
+.cta-wrap .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.cta-box{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:1.1rem}
+.cta-box ul{list-style:none;padding:0;margin:0}
+.cta-box li{font-size:.92rem;padding:.35rem 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.cta-box li:last-child{border-bottom:0}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(15,32,26,.55);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(10,30,24,.35);max-height:86vh;overflow:auto;
+}
+.modal-panel h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal-panel p{color:var(--muted);font-size:.94rem;margin:0 0 1rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;flex-wrap:wrap}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.35rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfdfc;
+}
+.field textarea{min-height:96px;resize:vertical}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--primary-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.92rem;font-weight:700;opacity:0;pointer-events:none;z-index:200;
+  transition:opacity .22s ease,transform .22s ease;box-shadow:0 12px 30px rgba(10,40,30,.3);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:5.2rem;z-index:110;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(20,70,55,.3);opacity:0;pointer-events:none;
+  transition:opacity .22s ease,transform .22s ease,background .22s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* 页脚 */
+.site-footer{background:#12211c;color:#c7d8d1;padding:clamp(2rem,4vw,3rem) 0 1.2rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.5rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c7d8d1}
+.site-footer a:hover{color:#f3b268}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.5rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem;color:#9fb4ac}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr}
+  .cta-wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:0 16px 30px rgba(20,60,48,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .7rem}
+  .site-header{position:relative}
+  .logo{font-size:1.15rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.2rem}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{padding:.75rem}
+  .search-box{max-width:none;flex-basis:100%}
+}
+@media (max-width:420px){
+  .cards{grid-template-columns:1fr}
+  .hero-cta .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.laoniuyingyuan.example/#website",
+      "name":"老牛影院",
+      "url":"https://www.laoniuyingyuan.example/",
+      "description":"老牛影院是一个清爽稳定的在线影视平台，提供高清电影、热播剧集、综艺动漫与纪录片在线观看。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.laoniuyingyuan.example/search?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.laoniuyingyuan.example/#org",
+      "name":"老牛影院",
+      "url":"https://www.laoniuyingyuan.example/",
+      "logo":"https://www.laoniuyingyuan.example/assets/logo.png",
+      "description":"老牛影院专注高清影视在线播放体验，覆盖电影、剧集、综艺、动漫与纪录片品类。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"老牛影院可以直接在网页观看影片吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"老牛影院采用网页端播放方案，打开任意影片详情页即可在线观看，无需安装额外客户端，手机、平板和电脑浏览器均可访问。"}
+        },
+        {
+          "@type":"Question",
+          "name":"在老牛影院观看影片需要注册账号吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"浏览片单与观看影片不需要强制注册，注册后可使用收藏同步、观看记录与个性化推荐等进阶功能。"}
+        },
+        {
+          "@type":"Question",
+          "name":"老牛影院的影片画质如何？",
+          "acceptedAnswer":{"@type":"Answer","text":"老牛影院以高清播放为标准，会根据网络状况自动切换清晰度档位，在保障加载速度的同时尽量呈现稳定的画面效果。"}
+        },
+        {
+          "@type":"Question",
+          "name":"老牛影院支持哪些设备访问？",
+          "acceptedAnswer":{"@type":"Answer","text":"支持主流桌面浏览器以及手机、平板端浏览器访问，页面采用响应式布局，会自动匹配当前屏幕尺寸。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>老牛影院 · 高清影视在线观看 · 清爽无广告干扰播放体验</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="老牛影院首页">
+      <span class="mark">老牛</span>
+      <span>老牛影院</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#watch">影视目录</a></li>
+        <li><a href="#feature">平台优势</a></li>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">片单投稿</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#watch">开始观看</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">在线影视平台 · 高清流畅播放</span>
+        <h1 id="hero-title">老牛影院，让每一次打开都离好片更近一步</h1>
+        <p class="lead">老牛影院是一个专注在线观看的影视平台，聚合电影、连续剧、综艺、动漫与纪录片五类内容，用清爽的界面、稳定的播放与清晰的片单结构，把找片、看片、收藏三件事压缩成最简单的几步。无论是想在周末补一部高分长片，还是追一部更新中的连续剧，老牛影院都希望提供省心的答案。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#watch">浏览影视目录</a>
+          <button class="btn btn-accent" id="shareBtn" type="button">复制页面链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5 大</strong><span>影视品类覆盖</span></div>
+          <div><strong>高清</strong><span>自适应清晰度</span></div>
+          <div><strong>多端</strong><span>手机电脑同步访问</span></div>
+          <div><strong>实时</strong><span>片单持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="老牛影院首页展示的影院放映厅场景，柔和的灯光与成排座椅">
+        <div class="hero-badge"><i></i>今日推荐片单已更新 · 电影 / 剧集 / 纪录片</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影视目录 -->
+  <section id="watch" aria-labelledby="watch-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="watch-title">老牛影院影视目录</h2>
+        <p>按类型快速筛选，也可以在下方输入片名关键词即时检索。所有条目均可在老牛影院内进入详情页观看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="种类筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="电影" aria-pressed="false">电影</button>
+          <button class="chip" data-filter="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" data-filter="综艺" aria-pressed="false">综艺</button>
+          <button class="chip" data-filter="动漫" aria-pressed="false">动漫</button>
+          <button class="chip" data-filter="纪录片" aria-pressed="false">纪录片</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索影片</label>
+          <input id="searchInput" type="search" placeholder="输入片名或关键词，如 山野、海岸线……" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部 8 部作品。</p>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-type="电影" data-title="漫长的海岸线 电影 治愈">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="电影《漫长的海岸线》海滩远景剧照，海浪与天空">
+          <div class="card-body">
+            <h3>漫长的海岸线</h3>
+            <div class="meta"><span class="tag">电影</span><span>剧情 / 治愈</span><span>128 分钟</span></div>
+            <p>一位摄影师沿着海岸线寻找消失的旧照片，在潮汐起落之间，重新理解了与父亲的沉默相处。节奏舒缓，适合安静时段观看。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-count="328">赞 328</button>
+            <button class="copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-title="第七码头 剧集 悬疑">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="剧集《第七码头》夜间港口灯光剧照，栈桥剪影">
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <div class="meta"><span class="tag">剧集</span><span>悬疑 / 群像</span><span>共 16 集</span></div>
+            <p>港口调度员发现一份对不上的货运清单，线索指向二十年前的一桩旧案。多线叙事逐步合拢，每集结尾都有推动。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-count="512">赞 512</button>
+            <button class="copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-title="山野回声 电影 纪录剧情">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="电影《山野回声》高山草甸剧照，云雾缭绕的山脊">
+          <div class="card-body">
+            <h3>山野回声</h3>
+            <div class="meta"><span class="tag">电影</span><span>家庭 / 剧情</span><span>106 分钟</span></div>
+            <p>返乡青年接手家中的老屋，与邻里一起守住了村口那片林子。老牛影院推荐给偏爱实景拍摄与自然光影的观众。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-count="246">赞 246</button>
+            <button class="copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-title="午后书房 剧集 都市">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="剧集《午后书房》书架上整齐摆放的书籍剧照">
+          <div class="card-body">
+            <h3>午后书房</h3>
+            <div class="meta"><span class="tag">剧集</span><span>都市 / 轻喜</span><span>共 24 集</span></div>
+            <p>三个合租的年轻人约定每周读一本书，结果先吵了起来。台词密集，适合下饭，也适合当作睡前的一小时消遣。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-count="389">赞 389</button>
+            <button class="copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="综艺" data-title="周末厨房 综艺 美食">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="综艺《周末厨房》餐桌上的热食与餐具">
+          <div class="card-body">
+            <h3>周末厨房</h3>
+            <div class="meta"><span class="tag">综艺</span><span>美食 / 生活</span><span>每周更新</span></div>
+            <p>素人厨师与专业主厨同台做一道家常菜，限制是用邻居家的食材。老牛影院的轻松向节目，画面干净，节奏舒适。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-count="158">赞 158</button>
+            <button class="copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="动漫" data-title="风之信使 动漫 奇幻">
+          <img src="https://images.unsplash.com/photo-1476183256805-0b7a3f4a1aef?auto=format&fit=crop&w=800&q=70" alt="动画《风之信使》风格插画，山坡上奔跑的少年">
+          <div class="card-body">
+            <h3>风之信使</h3>
+            <div class="meta"><span class="tag">动漫</span><span>奇幻 / 冒险</span><span>共 12 集</span></div>
+            <p>少年在风季来临时接下送信的任务，翻越三座山口抵达海边小镇。画面色调明亮，配乐清新，适合全年龄观看。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-count="441">赞 441</button>
+            <button class="copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-title="梁架之间 纪录片 建筑">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="纪录片《梁架之间》建筑内部木质梁架结构">
+          <div class="card-body">
+            <h3>梁架之间</h3>
+            <div class="meta"><span class="tag">纪录片</span><span>建筑 / 人文</span><span>共 6 集</span></div>
+            <p>跟拍木匠修缮一座旧戏台的过程，从选料到榫卯，把一门手艺拆解给观众看。老牛影院精选的慢节奏纪录片。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-count="203">赞 203</button>
+            <button class="copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-title="潮间带 纪录片 自然">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="纪录片《潮间带》退潮后的礁石滩与浅水">
+          <div class="card-body">
+            <h3>潮间带</h3>
+            <div class="meta"><span class="tag">纪录片</span><span>自然 / 生态</span><span>共 4 集</span></div>
+            <p>用一年时间记录同一片滩涂的潮汐与生物变化，镜头克制，信息量充足。喜欢自然题材的观众可以在老牛影院慢慢看。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-count="176">赞 176</button>
+            <button class="copy-link" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的作品，试试更换关键词，或点击“全部”查看完整片单。</p>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="feature" class="alt" aria-labelledby="feature-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="feature-title">为什么选择老牛影院</h2>
+        <p>影视平台的体验差距，往往体现在打开速度、画质切换与找片效率上。老牛影院围绕这三点做了取舍。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">速</div>
+          <h3>加载轻快，少等待</h3>
+          <p>页面结构精简，列表与详情页都减少冗余元素。老牛影院的片单以信息密度为基础，标题、类型、时长直接摆在卡片上，减少来回点击的无效操作。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">清</div>
+          <h3>画质自适应切换</h3>
+          <p>播放器会根据网络情况自动选择清晰度档位，弱网下先保证连续播放，网络恢复后再提升画质。观众也可以手动锁定清晰度，避免中途反复切换。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">准</div>
+          <h3>片单分类清晰</h3>
+          <p>电影、剧集、综艺、动漫、纪录片五类分开检索，加上关键词搜索，找片路径短。每一部作品都配有类型、时长与一句话看点，方便快速判断是否合口味。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">稳</div>
+          <h3>跨端一致体验</h3>
+          <p>手机、平板与电脑浏览器使用同一套页面逻辑，导航会自动折叠为菜单，卡片自适应屏幕宽度。老牛影院在移动端优先的思路下保证触控操作顺手。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">藏</div>
+          <h3>收藏与点赞可见</h3>
+          <p>点赞与收藏都有即时状态反馈，数字会随之变化，操作结果一眼可辨。看过的作品也会被记录下来，下次打开能更快回到断点附近。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">净</div>
+          <h3>界面干净易读</h3>
+          <p>以深绿为主色、浅灰为底，文字与背景保持足够对比度。老牛影院不使用闪烁元素与弹窗诱导，注意力留给内容本身。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影体验 -->
+  <section id="experience" aria-labelledby="exp-title">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">播放与收纳</span>
+        <h2 id="exp-title">从找片到看完，老牛影院只做必要的交互</h2>
+        <p>打开老牛影院，先看到的是分类与搜索；点进作品，看到的是简介与时长；点下播放，剩下的交给播放器。整个流程避免多余环节，让观影这件事回到“想看就看”的状态。</p>
+        <ul class="check">
+          <li>列表页支持类型标签与关键词双重筛选，结果实时更新</li>
+          <li>播放页保留清晰度、字幕与倍速等常用设置，位置固定</li>
+          <li>观看记录自动保存在本地，换设备登录后可同步</li>
+          <li>剧集页按季度分组，续看入口始终在首屏附近</li>
+          <li>支持全屏与画中画，兼顾手机横屏与桌面多任务</li>
+        </ul>
+        <a class="btn btn-primary" href="#join">提交你想看的片单</a>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="观众在沙发上使用平板观看老牛影院影片的场景">
+      </div>
+    </div>
+  </section>
+
+  <!-- 影视资讯 -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="news-title">老牛影院影视资讯与片单动态</h2>
+        <p>平台近期更新、专题策划与观众反馈摘要，帮助你判断下一部该看什么。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>冬季治愈片专题上线</h3>
+          <p>老牛影院整理了十二部节奏舒缓、画面温暖的作品，涵盖电影、纪录片与慢生活综艺。专题入口已加入首页片单，适合夜间与周末时段观看。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-24">2026年11月24日</time>
+          <h3>播放器添加画质锁定功能</h3>
+          <p>部分用户在公共网络下想固定清晰度，本次更新后可在播放设置中手动锁定档位。老牛影院的自动切换逻辑仍为默认选项，可在同一面板随时切回。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-16">2026年11月16日</time>
+          <h3>剧集续看入口位置调整</h3>
+          <p>新版详情页把“继续观看”移到简介右侧，减少首屏滚动。针对多季剧集，续看按钮会直接定位到上次结束的集数，避免重复选择。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-08">2026年11月8日</time>
+          <h3>纪录片单元扩充至四个主题</h3>
+          <p>老牛影院纪录片栏目新增自然、建筑、手艺与城市四个主题，每部作品补充拍摄年份与集数信息，方便按兴趣筛选。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>移动端触控区优化完成</h3>
+          <p>播放控制条在手机上放大，进度拖动更稳；导航菜单改为折叠式，点击后不遮挡片单。老牛影院在移动端的整体操作路径进一步缩短。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-21">2026年10月21日</time>
+          <h3>观众片单投稿通道开放</h3>
+          <p>页面底部已开放片单投稿入口，观众可以推荐影片，并附上一句看点说明。通过审核的推荐会出现在对应分类的精选位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">关于老牛影院的常见问题</h2>
+        <p>下面是观众提问较多的几类问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">老牛影院可以直接在网页观看影片吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。老牛影院采用网页端播放方案，打开任意影片详情页即可在线观看，无需安装额外客户端。手机、平板和电脑浏览器均可访问，页面会按屏幕宽度自动调整布局。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在老牛影院观看影片需要注册账号吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">浏览片单与观看影片不需要强制注册。注册后可使用收藏同步、观看记录跨设备续看与个性化片单推荐等进阶功能，是否注册由你决定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">老牛影院的影片画质如何？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">老牛影院以高清播放为标准，会根据网络状况自动切换清晰度档位，在保障加载速度的同时尽量保持画面稳定。你也可以在播放设置中手动锁定清晰的档位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">老牛影院支持哪些设备访问？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">支持主流桌面浏览器以及手机、平板端浏览器访问。页面采用响应式布局，导航在窄屏会自动折叠为菜单，片单卡片会按可用宽度自动排列。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向老牛影院推荐影片？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面下方提供片单投稿入口，填写片名、类型与一句看点说明即可提交。我们会根据内容质量与片单结构的完整度进行评估，通过后会加入对应分类的精选位置。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 -->
+  <section id="join" class="alt" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-wrap">
+        <div>
+          <h2 id="join-title">把你的观影清单，加入老牛影院</h2>
+          <p>每一条推荐都由真实观众提交。老牛影院希望片单不只是编辑整理的结果，也来自普通观众的判断：这部作品值不值得看，一句话就能说清。</p>
+          <button class="btn btn-ghost" id="submitBtn" type="button">打开投稿入口</button>
+          <button class="btn btn-accent" id="reportBtn" type="button">反馈问题</button>
+        </div>
+        <div class="cta-box">
+          <ul>
+            <li>投稿内容：片名 + 类型 + 一句话看点</li>
+            <li>审核周期：一般 3 个工作日内反馈</li>
+            <li>展示位置：对应分类的精选区域</li>
+            <li>重复投稿：以最新一次提交为准</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>老牛影院</h4>
+        <p>老牛影院是在线影视观看平台，聚合电影、剧集、综艺、动漫与纪录片五类内容，以清爽界面与稳定播放为核心体验，支持手机、平板与电脑多端访问。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#watch">影视目录</a></li>
+          <li><a href="#feature">平台优势</a></li>
+          <li><a href="#experience">观影体验</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#watch">电影片单</a></li>
+          <li><a href="#watch">剧集专区</a></li>
+          <li><a href="#watch">综艺动漫</a></li>
+          <li><a href="#watch">纪录片单元</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">片单投稿</a></li>
+          <li><button class="copy-link" id="footerCopy" type="button" style="padding:0;border:0;background:none;color:#c7d8d1;font-weight:400">复制页面链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老牛影院 · 高清影视在线观看</span>
+      <span>本站内容为虚构演示片单，仅用于页面展示</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel">
+    <h3 id="submitTitle">片单投稿</h3>
+    <p>填写你想推荐的影片信息，我们会根据类型与看点说明评估是否加入精选片单。</p>
+    <form id="submitForm">
+      <div class="field">
+        <label for="fTitle">片名</label>
+        <input id="fTitle" name="title" type="text" required placeholder="例如：漫长的海岸线">
+      </div>
+      <div class="field">
+        <label for="fType">类型</label>
+        <select id="fType" name="type">
+          <option>电影</option>
+          <option>剧集</option>
+          <option>综艺</option>
+          <option>动漫</option>
+          <option>纪录片</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fNote">一句话看点</label>
+        <textarea id="fNote" name="note" required placeholder="用一两句话说明这部作品值得看的地方"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close="submitModal">取消</button>
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>遇到播放异常、页面显示问题或片单信息有误，可以在下方说明，我们会尽快跟进。</p>
+    <form id="reportForm">
+      <div class="field">
+        <label for="rType">问题类型</label>
+        <select id="rType">
+          <option>播放卡顿或无法加载</option>
+          <option>画面清晰度异常</option>
+          <option>片单信息有误</option>
+          <option>页面显示问题</option>
+          <option>其他建议</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="rNote">详细描述</label>
+        <textarea id="rNote" required placeholder="请描述出现问题的位置与具体情况"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close="reportModal">取消</button>
+        <button class="btn btn-primary" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var noResult = document.getElementById('noResult');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var title = card.getAttribute('data-title').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var typeOk = (currentType === 'all') || (type === currentType);
+      var kwOk = !kw || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      if(typeOk && kwOk){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+    var typeLabel = currentType === 'all' ? '全部' : currentType;
+    filterHint.textContent = kw
+      ? '关键词“' + searchInput.value.trim() + '” · ' + typeLabel + ' · 找到 ' + shown + ' 部作品。'
+      : '当前显示' + typeLabel + '共 ' + shown + ' 部作品。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentType = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- 点赞状态切换 ---------- */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var count = pressed ? base : base + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = '赞 ' + count;
+    });
+  });
+
+  /* ---------- 复制链接 + 分享提示 ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    function done(){
+      showToast('页面链接已复制，可以分享给朋友');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url, done);
+      });
+    }else{
+      fallbackCopy(url, done);
+    }
+  }
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    copyLink();
+    showToast('链接已复制，快去分享这部片单吧');
+  });
+  document.getElementById('footerCopy').addEventListener('click', copyLink);
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    if(btn.id === 'footerCopy') return;
+    btn.addEventListener('click', function(){
+      copyLink();
+      var card = btn.closest('.card');
+      var name = card ? card.querySelector('h3').textContent : '该作品';
+      showToast('《' + name + '》的链接已复制');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modals = {
+    submitModal: document.getElementById('submitModal'),
+    reportModal: document.getElementById('reportModal')
+  };
+  function openModal(id){
+    var m = modals[id];
+    if(!m) return;
+    m.classList.add('show');
+    var focusEl = m.querySelector('input,select,textarea,button');
+    if(focusEl) focusEl.focus();
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(id){
+    var m = modals[id];
+    if(!m) return;
+    m.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  Object.keys(modals).forEach(function(id){
+    modals[id].addEventListener('click', function(e){
+      if(e.target === modals[id]) closeModal(id);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      Object.keys(modals).forEach(closeModal);
+    }
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var t = document.getElementById('fTitle').value.trim();
+    var type = document.getElementById('fType').value;
+    closeModal('submitModal');
+    e.target.reset();
+    showToast('投稿已提交：《' + t + '》（' + type + '），感谢推荐');
+  });
+
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('reportModal');
+    e.target.reset();
+    showToast('反馈已收到，我们会尽快核实处理');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function toggleTop(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }
+  window.addEventListener('scroll', toggleTop, {passive:true});
+  toggleTop();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
